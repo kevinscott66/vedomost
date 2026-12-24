@@ -1,5 +1,7 @@
 # Ведомость
 
+[English](README.en.md) · [Русский](README.md)
+
 Мини-учёт оплат учебного центра: ученики, платежи и задолженность за календарный месяц. Тестовый проект с адаптивным веб-интерфейсом, API на FastAPI и SQLite. Реальные платежи приложение не проводит.
 
 [Открыть демо](https://dobropalm.tech/demos/vedomost/) · [Прямой адрес Cloudflare](https://vedomost-demo.dobropalm.workers.dev/demos/vedomost/)
